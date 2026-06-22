@@ -1,0 +1,100 @@
+okno:
+  background_color: "white"
+  text_color: "black"
+  fullscreen: true
+
+parametry:
+  fixation_duration: 0.5
+  stimulus_duration: 0.5
+  response_window: 1.0
+  feedback_duration: 0.5
+
+bloki:
+  training_trials: 25
+  experimental_trials: 200
+
+proporcje:
+  go_ratio: 0.8
+  nogo_ratio: 0.2
+  max_consecutive_nogo: 3
+
+katalogi:
+  data_dir: "data"
+  apple_dir: "stimuli/apple"
+  social_dir: "stimuli/social"
+
+kontrolne:
+  go_stimuli:
+    - aparat.png
+    - appstore.png
+    - dyktafon.png
+    - facetime.png
+    - kalendarz.png
+    - notes.png
+    - pliki.png
+    - pogoda.png
+    - portfel.png
+    - safari.png
+    - telefon.png
+    - ustawienia.png
+    - wiadomosci.png
+    - zdjecia.png
+    - zdrowie.png
+    - zegar.png
+    - znajdz.png
+
+  nogo_stimuli:
+    - kalkulator.png
+
+eksperymentalne:
+  go_stimuli:
+    - aparat.png
+    - appstore.png
+    - dyktafon.png
+    - facetime.png
+    - kalendarz.png
+    - pliki.png
+    - pogoda.png
+    - portfel.png
+    - notes.png
+    - safari.png
+    - telefon.png
+    - ustawienia.png
+    - wiadomosci.png
+    - zdjecia.png
+    - zdrowie.png
+    - zegar.png
+    - znajdz.png
+    - kalkulator.png
+
+  nogo_stimuli:
+    - instagram.png
+    - tiktok.png
+    - snapchat.png
+    - facebook.png
+    - messenger.png
+    - x.png
+    - pinterest.png
+    - spotify.png
+
+feedback:
+  error_symbol: "X"
+  error_color: "red"
+
+training:
+  minimum_accuracy: 0.80
+
+data_columns:
+  - ID
+  - WIEK
+  - PŁEĆ
+  - CZAS_PRZED_EKRANEM
+  - BLOCK
+  - TRIAL
+  - STIMULUS
+  - TRIAL_TYPE
+  - RESPONSE
+  - CORRECT
+  - RT
+  - OMISSION_ERROR
+  - COMMISSION_ERROR
